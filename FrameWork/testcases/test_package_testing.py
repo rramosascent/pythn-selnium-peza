@@ -7,13 +7,13 @@ from FrameWork.peza.peza_execution_plan.import_permit_execution_plan import Impo
 from FrameWork.ECP.ecp_execution_scripts.ecp_sign_up_execution_plan import ecpExecutionPlanExcelRead
 
 
-# @pytest.mark.usefixtures("setup")
-# class TestPezaSignup01:
-#     def test_new_sign_up_enterprise(self):
-#         planned_test_execution = SignUpExecutionPlanExcelRead(self.driver)
-#         planned_test_execution.test_execution_plan_read_excel(r"C:\Scripts\PEZA CP\20231130_PEZA_CPF_v1.1 - Sign-up Enterprise - SolePro.xlsx")
-#         time.sleep(5)
-#
+@pytest.mark.usefixtures("setup")
+class TestPezaSignup01:
+    def test_new_sign_up_enterprise(self):
+        planned_test_execution = SignUpExecutionPlanExcelRead(self.driver)
+        planned_test_execution.test_execution_plan_read_excel(r"C:\Scripts\PEZA CP\20231130_PEZA_CPF_v1.1 - Sign-up Enterprise - SolePro.xlsx")
+        time.sleep(5)
+
 #     def test_new_sign_up_enterprise(self):
 #         planned_test_execution = SignUpExecutionPlanExcelRead(self.driver)
 #         planned_test_execution.test_execution_plan_read_excel(r"C:\Scripts\PEZA CP\20231130_PEZA_CPF_v1.1 - Sign-up Enterprise - Partnership.xlsx")
@@ -128,12 +128,12 @@ from FrameWork.ECP.ecp_execution_scripts.ecp_sign_up_execution_plan import ecpEx
 #         planned_test_execution.test_execution_plan_read_excel(r"C:\Scripts\PEZA CP\20231130_PEZA_CPF_v1.1 - BERMS Enterprise New.xlsx")
 #         time.sleep(5)
 
-@pytest.mark.usefixtures("setup")
-class TestPezaBermsTestCase3:
-    def test_enterprise_new_berms_new_signup(self):
-        planned_test_execution = BermsExecutionPlanExcelRead(self.driver)
-        planned_test_execution.test_execution_plan_read_excel(r"C:\Scripts\PEZA CP\20231130_PEZA_CPF_v1.1 - BERMS Enterprise New - New Sign up.xlsx")
-        time.sleep(5)
+# @pytest.mark.usefixtures("setup")
+# class TestPezaBermsTestCase3:
+#     def test_enterprise_new_berms_new_signup(self):
+#         planned_test_execution = BermsExecutionPlanExcelRead(self.driver)
+#         planned_test_execution.test_execution_plan_read_excel(r"C:\Scripts\PEZA CP\20231130_PEZA_CPF_v1.1 - BERMS Enterprise New - New Sign up.xlsx")
+#         time.sleep(5)
 
 # @pytest.mark.usefixtures("setup")
 # class TestPezaBermsTestCase3:

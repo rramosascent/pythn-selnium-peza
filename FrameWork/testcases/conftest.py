@@ -17,7 +17,7 @@ def setup(request):
 
     driver = webdriver.Chrome()
     # driver.get("http://192.168.20.15:81/peza/login")
-    driver.get("http://192.168.20.15:81/peza-v2/login")
+    driver.get("http://192.168.20.25:82/peza/login")
     driver.maximize_window()
     request.cls.driver = driver
     yield
