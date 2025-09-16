@@ -10,7 +10,8 @@ class AdminManageUsersRecentApps(FrameWorkBaseDriver):
             "link_dt_open_first_record": '//table[@id="dt_usermaintenance"]//tbody//tr//td[2]//a//div',
             "option_sign_up_application_status": '//select[@id="authStatus"]',
             "button_sign_up_application_status_proceed": '//button[@id="btnSubmit"]',
-            "button_modal_sign_up_status_confirmation": '//html//body//div[3]//div//div[6]//button[1][text()="Yes"]'
+            "button_modal_sign_up_status_confirmation": '//html//body//div[3]//div//div[6]//button[3][text()="Proceed"]',
+            "button_modal_sign_up_status_confirmation_ok": '//html//body//div[3]//div//div[6]//button[3]'
         }
 
         return_element_names = {
@@ -18,7 +19,8 @@ class AdminManageUsersRecentApps(FrameWorkBaseDriver):
             "link_dt_open_first_record": '',
             "option_sign_up_application_status": '',
             "button_sign_up_application_status_proceed": '',
-            "button_modal_sign_up_status_confirmation": ''
+            "button_modal_sign_up_status_confirmation": '',
+            "button_modal_sign_up_status_confirmation_ok": ''
         }
 
         return field_elements_locations[get_element], return_element_names[get_element]

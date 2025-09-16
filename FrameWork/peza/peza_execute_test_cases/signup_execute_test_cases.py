@@ -27,6 +27,8 @@ class ExecuteSignUpTestCases(FrameWorkBaseDriver):
     def peza_function_element_action_click(self, element_location):
         return self.function_element_action_click(element_location)
 
+    def peza_function_element_action_2_modal_confirm(self, element_location):
+        return self.function_element_action_2_modal_confirm(element_location)
     def peza_function_element_action_no_wait_click(self, element_location):
         return self.function_element_action_no_wait_click(element_location)
 
@@ -84,6 +86,8 @@ class ExecuteSignUpTestCases(FrameWorkBaseDriver):
                 return self.peza_function_date_picker_select_date_v2(other_element_location, test_data, get_field_element_location)
             case 'click':
                 return self.peza_function_element_action_click(element_location)
+            case 'click3':
+                return self.peza_function_element_action_2_modal_confirm(element_location)
             case 'tick':
                 get_field_element_location = other_element_location[test_data]
                 return self.peza_function_element_action_click(get_field_element_location)

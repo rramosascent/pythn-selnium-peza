@@ -86,11 +86,14 @@ class SignUpAllElementLocations(FrameWorkBaseDriver):
             "button_proceed_application_confirmation": '//button[@id="btnSubmitRegistration"]',
             "btn_submit_accept_terms_and_cond": '//button[@id="btnSubmit"]',
             "cbox_accept_terms_and_cond": '//input[@id="agreeCheckbox"]',
-            "btn_modal_acceptance_confirmation": '//html//body//div[14]//div//div[6]//button[1]'
+            "btn_modal_acceptance_confirmation": '//html//body//div[14]//div//div[6]//button[3][text()="Proceed"]',
+            "btn_modal_acceptance_confirmation1": '//html//body//div[14]//div//div[6]//button[3][text()="Okay"]'
+            # '/html/body/div[14]/div/div[6]/button[3]'
         }
 
         return_element_names = {
             "button_proceed_application_confirmation": '',
+            "btn_modal_acceptance_confirmation1": '',
             "cbox_accept_terms_and_cond": '',
             "btn_submit_accept_terms_and_cond": '',
             "btn_modal_acceptance_confirmation": ''
@@ -129,7 +132,9 @@ class SignUpAllElementLocations(FrameWorkBaseDriver):
 
     def get_company_information_sup_docs(self, get_element):
         field_elements_locations = {
-            "path_supporting_document_file": '//input[@name="file_ecozone_section"]',
+            "path_supporting_document_file_2": '//input[@id="supportingDocumentFilename2"]',
+            "button_supporting_document_2_add": '//button[@id="btnAddSupportingDocument2"]',
+            "path_supporting_document_file": '//input[@id="supportingDocumentFilename"]',
             "txt_supporting_document_desc": '//input[@name="description_ecozone_section"]',
             "dp_supporting_document_validity": '//html//body//form//div//div//div//div//div//div[2]//div//div[1]//div[4]//div//div//div[8]//div[2]//div[1]//div[3]//input[2]',
             "button_supporting_document_add": '//button[@id="btnAddSupportingDocument"]',
@@ -156,6 +161,8 @@ class SignUpAllElementLocations(FrameWorkBaseDriver):
         }
 
         return_element_names = {
+            "path_supporting_document_file_2": '',
+            "button_supporting_document_2_add": '',
             "path_supporting_document_file": '',
             "txt_supporting_document_desc": '',
             "dp_supporting_document_validity": '',
